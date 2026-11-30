@@ -1,6 +1,6 @@
 cask "ledge" do
-  version "0.3.1"
-  sha256 "e5a0514e78f84f345634b7366f1d7cd1ff15fff389010e66f1585b61de72c5a3"
+  version "0.3.2"
+  sha256 "5a39f7d8ed31c7f51e8dd6b4909ca1c5026177a0a1fabe943a9a2887800f0828"
 
   url "https://github.com/klar-run/ledge/releases/download/v#{version}/Ledge.dmg"
   name "Ledge"
