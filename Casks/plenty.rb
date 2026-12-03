@@ -1,6 +1,6 @@
 cask "plenty" do
-  version "0.3.0"
-  sha256 "da84af912fb94e7bf1643a01998540d91dbed056d9c1cac2c9d34e27b40c26d5"
+  version "0.3.1"
+  sha256 "71c1d216c00ccdfae1d8082295a1da81b966e94d25f7f0137fdefe9223cbb2fa"
 
   url "https://github.com/klar-run/plenty/releases/download/v#{version}/Plenty.dmg"
   name "Plenty"
